@@ -46,7 +46,7 @@ return [
 
     'extensions' => [
         League\CommonMark\Extension\CommonMark\CommonMarkCoreExtension::class,
-        Laravel\Unfenced\UnfencedExtension::class,
+        App\Markdown\FencedCodeExtension::class,
         App\Markdown\CalloutExtension::class,
         League\CommonMark\Extension\GithubFlavoredMarkdownExtension::class,
         League\CommonMark\Extension\HeadingPermalink\HeadingPermalinkExtension::class,

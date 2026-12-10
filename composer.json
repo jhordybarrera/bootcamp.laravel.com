@@ -11,7 +11,6 @@
         "laravel/framework": "^13.0",
         "laravel/sanctum": "^4.5",
         "laravel/tinker": "^3.2",
-        "laravel/unfenced": "dev-main",
         "torchlight/torchlight-commonmark": "^0.6.0",
         "torchlight/torchlight-laravel": "^0.6.2"
     },
@@ -23,13 +22,6 @@
         "phpunit/phpunit": "^11.5",
         "spatie/laravel-ignition": "^2.12"
     },
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/laravel-labs/unfenced.git",
-            "no-api": true
-        }
-    ],
     "autoload": {
         "psr-4": {
             "App\\": "app/",
